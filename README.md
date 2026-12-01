@@ -3,16 +3,17 @@
 PubArchive converts Publisher files to PDF, compares conversion results and
 exports organized archives on Windows x64. Website: https://getpubarchive.com
 
-## Pre-launch status
+## PubArchive v1.0.0
 
-No download release is published yet. v1.0.0 assets are being reviewed in a
-private draft release; checkout and public download links remain closed.
-This repository does not contain proprietary PubArchive application source or
-the private product repository's Git history.
+[Download the Windows x64 installer and matching third-party sources](https://github.com/BigPouw/pubarchive-downloads/releases/tag/v1.0.0).
+The release provides the installer, source ZIP and SHA256SUMS.txt together.
+Free supports 10 files per batch, repeat batches, no watermark or expiry.
+Pro purchases are not open. No launch offer period has started.
 
-When approved, each versioned release will provide the Windows x64 installer,
-matching third-party source ZIP, and SHA256SUMS.txt together. Verify the hash
-before deciding to run the unsigned installer. Windows may show a warning.
+The installer is unsigned. Verify its SHA-256 before running it; Windows may
+show a SmartScreen warning. Independent clean Windows testing remains pending;
+conversion fidelity depends on fonts and document contents.
+This repository contains no proprietary application source or private product Git history.
 
 See THIRD_PARTY_NOTICES.md and SOURCE-CODE.md for component notices and source
 availability. Third-party licenses preserve their own rights. In particular,

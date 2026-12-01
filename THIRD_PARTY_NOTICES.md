@@ -34,9 +34,11 @@ are source material, not product features or marketing assets. Application
 design derivatives are from the user-supplied Gemini Archival Folio design;
 no paid external asset or remote font dependency was introduced.
 
-See SOURCE-CODE.md for the versioned source delivery. No public source service
-has been deployed. Installer and matching source ZIP must be published together
-in a subsequent authorized deployment. Contact: support@getpubarchive.com.
+See SOURCE-CODE.md for the versioned source delivery. The unchanged v1.0.0
+installer and matching D08-D01 source ZIP are publicly available together at
+https://github.com/BigPouw/pubarchive-downloads/releases/tag/v1.0.0
+Dated preparatory publication wording inside those artifacts is superseded by
+this access information; license terms are unchanged. Contact: support@getpubarchive.com.
 The missing dfa/brotli root attribution evidence is disclosed, not reconstructed;
 no blanket legal clearance is claimed. Historical research remains in Git/docs,
 not in the current public source delivery.
